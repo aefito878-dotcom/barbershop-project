@@ -1,0 +1,1585 @@
+*{
+   margin: 0;
+}
+
+body{
+   width: 100%;
+}
+
+header {
+display: flex;
+justify-content: space-around;
+margin: 0px;
+background-color:black;
+align-items: center;
+height: 80px;
+font-family: Arial, sans-serif;
+}
+
+.headerpic{
+height: 25px;
+width: 100px;
+}
+
+button {
+background-color: #b8a169;
+    width: 200px;
+    height: 50px;
+    border: none;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+nav{
+display: flex;
+gap: 50px;
+text-align: center;
+}
+
+nav a{
+text-decoration: none;
+color: white;
+}
+
+nav a:hover{
+color: #b8a169;
+}
+
+button:hover{
+background-color: white;
+color: #b8a169;
+transition: 0.3s,ease-in-out;
+}
+
+
+.hero {
+    min-height: 722px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+     url("https://assets.nicepagecdn.com/d2cc3eaa/6401142/images/client-doing-hair-cut-2-min.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 max(20px, calc((100% - 1170px) / 2));
+    box-sizing: border-box;
+}
+
+.barbershoptext {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+}
+
+.barbershoptext h1 {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1.05;
+}
+
+.barbershop-subtitle {
+    color: white;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    font-weight: 400;
+    margin: 35px 0;
+}
+
+.appointment-button {
+    width: 265px;
+    height: 49px;
+    border: none;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+
+
+.barber-intro {
+    background-color: #1a1a1a;
+    color: white;
+    display: grid;
+    grid-template-columns: 428px 1fr;
+    column-gap: 49px;
+    align-items: start;
+    padding: 40px max(20px, calc((100% - 1170px) / 2)) 60px;
+    box-sizing: border-box;
+}
+
+.welcome-text {
+    grid-column: 1 / -1;
+}
+
+.welcome-text h1 {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.barber-images {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 24px;
+    margin: 55px 0 23px;
+}
+
+.barber1,
+.barber2 {
+    min-width: 0;
+    width: 0;
+    height: 299px;
+    object-fit: cover;
+    display: block;
+}
+
+.barber1 {
+    flex: 613 1 0;
+}
+
+.barber2 {
+    flex: 572 1 0;
+}
+
+.barbershoplogo {
+    height: 300px;
+    background-color: #2d2d2d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.barbershoplogo img {
+    width: 230px;
+    height: auto;
+}
+
+.working-hours {
+    color: white;
+    font-family: "Open Sans", Arial, sans-serif;
+    padding-top: 25px;
+}
+
+.working-hours br {
+    display: none;
+}
+
+.phone-number {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #b9a26a;
+}
+
+.working-hours h2 {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 27px;
+    margin-top: 15px;
+}
+
+.divider {
+    width: 90px;
+    border: none;
+    border-top: 1px solid #b9a26a;
+    margin: 25px 0 22px;
+}
+
+.part2 p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.part3 {
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.6;
+    margin-top: 40px;
+}
+
+
+.section3 {
+    background-color: #333333;
+    color: white;
+    font-family: "Open Sans", Arial, sans-serif;
+    display: grid;
+    grid-template-columns: 1fr 593px;
+    grid-template-rows: 1fr auto auto 1fr;
+    column-gap: 65px;
+    padding: 45px max(20px, calc((100% - 1170px) / 2));
+    box-sizing: border-box;
+}
+
+.welcome-text2 {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.welcome-text2 br {
+    display: none;
+}
+
+.welcome-text2 h5 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.welcome-text2 h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.welcome-text2 h1::after {
+    content: "";
+    display: block;
+    width: 90px;
+    border-top: 1px solid #b9a26a;
+    margin-top: 20px;
+}
+
+.paragraph {
+    grid-column: 1;
+    grid-row: 3;
+    font-size: 13.5px;
+    line-height: 1.6;
+    margin-top: 30px;
+}
+
+.paragraph br {
+    display: none;
+}
+
+.paragraph p {
+    margin: 20px 0;
+}
+
+.read-more,
+.read-more-button {
+    width: auto;
+    height: 49px;
+    padding: 0 40px;
+    border: none;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.section3pic {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+}
+
+.section3pic img {
+    width: 100%;
+    height: 461px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* ---------- big picture ---------- */
+
+#section4pic {
+    width: 100%;
+    height: 495px;
+    overflow: hidden;
+}
+
+#section4pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.section5 {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: "Open Sans", Arial, sans-serif;
+    text-align: center;
+    padding: 45px max(20px, calc((100% - 1170px) / 2)) 70px;
+    box-sizing: border-box;
+}
+
+.section5text h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.section5text p {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.section5main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.barber-logo211 {
+    width: 458px;
+    height: 438px;
+    object-fit: cover;
+    display: block;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 304px);
+    gap: 16px;
+}
+
+.cards div {
+    height: 211px;
+    background-color: #b9a26a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.cards img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.prices {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: "Open Sans", Arial, sans-serif;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    padding: 30px max(20px, calc((100% - 1170px) / 2)) 80px;
+    box-sizing: border-box;
+}
+
+.prices::before {
+    content: "Our Pricing";
+    grid-column: 1 / -1;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+.prices div {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 25px;
+    border-bottom: 1px solid #555;
+}
+
+.prices h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.price {
+    font-family: "Montserrat", sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #b9a26a;
+    text-align: right;
+}
+
+.prices p {
+    grid-column: 1 / -1;
+    margin-top: 12px;
+}
+
+.prices i {
+    font-size: 14px;
+    color: #bbb;
+}
+
+.section7 {
+    min-height: 479px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+    url(https://assets.nicepagecdn.com/d2cc3eaa/6401142/images/human-face-expressions-emotions-headshot-young-model-with-thick-beard-posing-with-angry-unfriendly-look3-min.jpg);
+    background-position: 50% 40%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    column-gap: 80px;
+    align-content: center;
+    padding: 40px max(20px, calc((100% - 1170px) / 2));
+    box-sizing: border-box;
+}
+
+.procent {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+}
+
+.procent h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 90px;
+    font-weight: 700;
+    line-height: 1.05;
+}
+
+.section7 > div:nth-child(2) {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: end;
+}
+
+.section7 > div:nth-child(2) h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.buttondiv {
+    grid-column: 3;
+    grid-row: 2;
+    align-self: start;
+    margin-top: 25px;
+}
+
+.buttondiv button {
+    width: auto;
+    height: 49px;
+    padding: 0 40px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 0;
+    color: white;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+
+
+.section8 {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: "Open Sans", Arial, sans-serif;
+    padding: 50px max(20px, calc((100% - 1170px) / 2)) 70px;
+    box-sizing: border-box;
+}
+
+.section8text {
+    text-align: center;
+}
+
+.section8text h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.section8text p {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.stories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.stories div {
+    background-color: #b9a26a;
+}
+
+.stories img {
+    width: 100%;
+    height: 249px;
+    object-fit: cover;
+    display: block;
+}
+
+.stories h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    padding: 22px 20px 0;
+}
+
+.stories p {
+    font-size: 13px;
+    padding: 15px 20px 22px;
+}
+
+@media (max-width: 1000px) {
+
+    header {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    nav {
+        gap: 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 540px;
+        justify-content: center;
+    }
+
+    .barbershoptext {
+        align-items: center;
+        text-align: center;
+    }
+
+    .barbershoptext h1 {
+        font-size: 52px;
+    }
+
+    .barber-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .barber-images {
+        flex-direction: column;
+        margin: 35px 0 20px;
+    }
+
+    .barber1,
+    .barber2 {
+        flex: none;
+        width: 100%;
+    }
+
+    .barbershoplogo {
+        margin-bottom: 20px;
+    }
+
+    .section3 {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        row-gap: 0;
+    }
+
+    .welcome-text2,
+    .paragraph,
+    .section3pic {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .section3pic {
+        margin-top: 30px;
+    }
+
+    .section3pic img {
+        height: auto;
+    }
+
+    #section4pic {
+        height: 320px;
+    }
+
+    .section5main {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .barber-logo211 {
+        width: 100%;
+        height: auto;
+    }
+
+    .cards {
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section7 {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+        row-gap: 25px;
+    }
+
+    .procent,
+    .section7 > div:nth-child(2),
+    .buttondiv {
+        grid-column: 1;
+        grid-row: auto;
+        align-self: auto;
+        margin-top: 0;
+    }
+
+    .stories {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .prices {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 460px;
+    }
+
+    .barbershoptext h1 {
+        font-size: 36px;
+    }
+
+    .welcome-text h1,
+    .welcome-text2 h1,
+    .section5text h1,
+    .section8text h1,
+    .prices::before {
+        font-size: 30px;
+    }
+
+    #section4pic {
+        height: 220px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .procent h1 {
+        font-size: 64px;
+    }
+
+    .section7 > div:nth-child(2) h1 {
+        font-size: 24px;
+    }
+}
+
+  .footer {
+      background: #000;
+      color: #fff;
+      padding: 60px 20px 30px;
+      text-align: center;
+    }
+
+   
+    .footer-columns {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .column {
+      flex: 1;
+    }
+
+    .column h3 {
+      font-family: "Montserrat", sans-serif;
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .column p {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .gold {
+      color: #b9a26a;
+      font-weight: 600;
+    }
+
+    
+    .logo {
+      width: 110px;
+      margin-bottom: 20px;
+    }
+
+    .small-text {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .small-text a {
+      color: #fff;
+    }
+
+    .hours {
+      margin-top: 15px;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .hours strong {
+      display: inline-block;
+      width: 90px;
+      text-align: right;
+      margin-right: 15px;
+    }
+
+    .contact {
+      margin-top: 20px;
+    }
+
+    .social {
+      margin-top: 25px;
+    }
+
+ .social a {
+  margin: 0 10px;
+}
+
+.social img {
+  width: 22px;
+  height: 22px;
+}
+    
+
+    .whatsapp-icon {
+      font-size: 55px;
+      color: #4caf50;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 17px 40px;
+      background: #b9a26a;
+      color: #000;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #d1ba80;
+    }
+
+
+.ab-container {
+    max-width: 1210px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.ab-title {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+}
+
+.ab-hero {
+    height: 658px;
+    /* PASTE YOUR HERO IMAGE URL inside url("...") */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url("https://assets.nicepagecdn.com/d2cc3eaa/6401142/images/medium-shot-man-getting-haircut2-min.jpg") center / cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.ab-hero h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 80px;
+    font-weight: 800;
+}
+
+.ab-hero p {
+    font-family: "Open Sans", sans-serif;
+    font-size: 19px;
+    max-width: 440px;
+    margin-top: 20px;
+}
+
+.ab-hero button {
+    width: 265px;
+    height: 49px;
+    margin-top: 35px;
+    border: none;
+    background-color: #b9a26a;
+    color: #1a1a1a;
+    font-size: 13px;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.ab-hero button:hover {
+    background-color: white;
+    color: #b9a26a;
+}
+
+.ab-hero small {
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+.ab-hero small a {
+    color: white;
+}
+
+.ab-welcome {
+    background-color: #1a1a1a;
+    padding: 30px 0 70px;
+    color: white;
+}
+
+.ab-welcome-row {
+    display: flex;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.ab-welcome-row img {
+    width: 604px;
+    height: 466px;
+    object-fit: cover;
+    display: block;
+}
+
+.ab-welcome-info {
+    padding-top: 25px;
+    font-family: "Open Sans", sans-serif;
+}
+
+.ab-phone {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #b9a26a;
+}
+
+.ab-welcome-info h2 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+.ab-line {
+    width: 90px;
+    border: none;
+    border-top: 1px solid white;
+    margin: 30px 0 25px;
+}
+
+.ab-days {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.ab-days strong {
+    display: inline-block;
+    width: 130px;
+}
+
+.ab-note {
+    font-style: italic;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 40px;
+}
+
+.ab-note a {
+    color: #b9a26a;
+}
+
+.ab-gold-line {
+    width: 80%;
+    border: none;
+    border-top: 2px solid #b9a26a;
+    margin: 25px auto 25px;
+}
+
+.ab-small {
+    font-size: 13px;
+}
+
+.ab-story {
+    background-color: #1a1a1a;
+    padding: 80px 0 110px;
+    color: white;
+}
+
+.ab-story-row {
+    display: flex;
+    gap: 40px;
+    margin-top: 50px;
+    position: relative;
+    padding: 0 20px;
+}
+
+.ab-story-item {
+    flex: 1;
+}
+
+.ab-story-item h3 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.ab-story-item p {
+    font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #999;
+}
+
+.ab-arrow {
+    position: absolute;
+    top: 105px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #a89c7a;
+    color: #1a1a1a;
+    text-align: center;
+    line-height: 30px;
+    font-size: 22px;
+}
+
+.ab-arrow-left {
+    left: -16px;
+}
+
+.ab-arrow-right {
+    right: -16px;
+}
+
+
+.ab-team {
+    background-color: #333333;
+    padding: 70px 0;
+    color: white;
+    text-align: center;
+}
+
+.ab-team-small {
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.ab-team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 45px;
+    text-align: left;
+}
+
+.ab-card {
+    background-color: white;
+    padding: 25px;
+}
+
+.ab-card img.ab-photo {
+    width: 100%;
+    height: 296px;
+    object-fit: cover;
+    display: block;
+}
+
+.ab-role {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #b9a26a;
+    margin-top: 20px;
+}
+
+.ab-name {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-top: 18px;
+}
+
+.ab-social {
+    margin-top: 20px;
+}
+
+.ab-social img {
+    width: 14px;
+    height: 14px;
+    margin-right: 14px;
+}
+
+
+.ab-services {
+    background-color: #1a1a1a;
+    padding: 60px 0 40px;
+    text-align: center;
+}
+
+.ab-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 35px;
+}
+
+.ab-tabs button {
+    width: auto;
+    height: 38px;
+    padding: 0 21px;
+    border: none;
+    border-radius: 0;
+    background-color: #4a4a4a;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.ab-tabs button:hover {
+    background-color: #666;
+    color: white;
+}
+
+.ab-tabs button.active {
+    background-color: #b9a26a;
+    color: #1a1a1a;
+}
+
+.ab-panel {
+    background-color: white;
+    padding: 60px 20px 60px;
+    font-family: "Open Sans", sans-serif;
+    color: #1a1a1a;
+}
+
+.ab-panel img {
+    width: 193px;
+    height: 193px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.ab-panel p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.ab-panel .bold {
+    font-weight: 700;
+    font-size: 15px;
+    margin: 25px auto 20px;
+}
+
+.ab-credit {
+    margin-top: 30px;
+    font-family: "Open Sans", sans-serif;
+    font-style: italic;
+    font-size: 14px;
+    color: white;
+}
+
+.ab-credit a {
+    color: #b9a26a;
+}
+
+
+@media (max-width: 900px) {
+    .ab-hero h1 {
+        font-size: 48px;
+    }
+
+    .ab-welcome-row,
+    .ab-story-row {
+        flex-direction: column;
+    }
+
+    .ab-welcome-row img {
+        width: 100%;
+        height: auto;
+    }
+
+    .ab-team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ab-tabs {
+        flex-wrap: wrap;
+    }
+
+    .ab-arrow {
+        display: none;
+    }
+}
+
+.ct-container {
+    max-width: 1210px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.ct-title {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+}
+
+.ct-hero {
+    height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url("https://assets.nicepagecdn.com/d2cc3eaa/6401142/images/man-getting-his-hair-trimmed-with-trimmer4-min.jpg") center / cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.ct-hero h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 80px;
+    font-weight: 800;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.ct-hero small {
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    margin-top: 35px;
+}
+
+.ct-hero small a {
+    color: white;
+}
+
+.ct-welcome {
+    background-color: #1a1a1a;
+    padding: 20px 0 50px;
+    color: white;
+}
+
+.ct-welcome-row {
+    display: flex;
+    align-items: center;
+    margin-top: 55px;
+}
+
+.ct-logo-box {
+    flex: 1;
+    text-align: center;
+}
+
+.ct-logo-box img {
+    width: 230px;
+}
+
+.ct-info {
+    flex: 1.4;
+    font-family: "Open Sans", sans-serif;
+}
+
+.ct-phone {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    color: #b9a26a;
+}
+
+.ct-info h2 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+.ct-line {
+    width: 90px;
+    border: none;
+    border-top: 1px solid #b9a26a;
+    margin: 30px 0 25px;
+}
+
+.ct-days {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.ct-days strong {
+    display: inline-block;
+    width: 135px;
+}
+
+.ct-note {
+    font-style: italic;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 40px;
+}
+
+.ct-note a {
+    color: #b9a26a;
+}
+
+/* photo strip */
+.ct-photos {
+    display: flex;
+    gap: 9px;
+    margin-top: 55px;
+    position: relative;
+}
+
+.ct-photos img {
+    flex: 1;
+    width: 25%;
+    height: 313px;
+    object-fit: cover;
+    display: block;
+}
+
+.ct-arrow {
+    position: absolute;
+    top: 50%;
+    margin-top: -16px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+    line-height: 30px;
+    font-size: 22px;
+}
+
+.ct-arrow-left {
+    left: 12px;
+}
+
+.ct-arrow-right {
+    right: 12px;
+}
+
+/* ---------- 3. get in touch ---------- */
+.ct-touch {
+    min-height: 708px;
+    display: flex;
+    align-items: center;
+    /* PASTE YOUR PICTURE URL inside url("...") */
+    background: linear-gradient(to right, rgba(0, 0, 0, 0) 40%, #000 62%),
+                url("https://images02.nicepagecdn.com/a1389d7bc73adea1e1c1fb7e/8bf4f074067f5e5a9d58e2e9/pexels-pixabay-90764.jpg") left center / auto 100% no-repeat #000;
+}
+
+.ct-form-box {
+    margin-left: 52.8%;
+    width: 560px;
+    color: white;
+    text-align: center;
+}
+
+.ct-form-box h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.ct-form-box p {
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 20px 0 30px;
+}
+
+.ct-form {
+    border: 6px solid #b9a26a;
+    padding: 25px 25px 25px;
+    text-align: left;
+}
+
+.ct-form input,
+.ct-form textarea {
+    width: 100%;
+    padding: 18px 10px;
+    margin-bottom: 8px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #999;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+}
+
+.ct-form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.ct-form input:focus,
+.ct-form textarea:focus {
+    outline: none;
+    border-bottom-color: #b9a26a;
+}
+
+.ct-form button {
+    display: block;
+    width: 100%;
+    height: 46px;
+    margin-top: 25px;
+    border: none;
+    background-color: #b9a26a;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.ct-form button:hover {
+    background-color: white;
+    color: #b9a26a;
+}
+
+/* ---------- phones ---------- */
+@media (max-width: 900px) {
+    .ct-hero h1 {
+        font-size: 48px;
+    }
+
+    .ct-welcome-row {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .ct-photos {
+        flex-wrap: wrap;
+    }
+
+    .ct-photos img {
+        flex: none;
+        width: calc(50% - 5px);
+        height: 220px;
+    }
+
+    .ct-arrow {
+        display: none;
+    }
+
+    .ct-touch {
+        background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+                    url("https://placehold.co/950x708/111/333?text=Photo") center / cover no-repeat #000;
+        padding: 50px 20px;
+    }
+
+    .ct-form-box {
+        margin: 0 auto;
+        width: 100%;
+        max-width: 560px;
+    }
+}
+
+/* ==========================================================
+   ANIMATIONS - slow, smooth and a bit delayed (Nicepage style)
+   Paste this at the very BOTTOM of barbershop.css
+   (if you pasted the old animations code, delete it first)
+   ========================================================== */
+
+/* ---------- the keyframes (small, gentle movements) ---------- */
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInLeft {
+    from { opacity: 0; transform: translateX(-80px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+    from { opacity: 0; transform: translateX(80px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes zoomIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-60px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+html {
+    overflow-x: hidden;
+}
+
+
+
+header {
+    animation: slideDown 1.6s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both;
+}
+
+.barbershoptext h1 {
+    animation: slideInRight 2.4s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both;
+}
+
+.barbershop-subtitle {
+    animation: fadeInUp 2.4s cubic-bezier(0.16, 1, 0.3, 1) 1.4s both;
+}
+
+.appointment-button {
+    animation: fadeInUp 2.4s cubic-bezier(0.16, 1, 0.3, 1) 2s both;
+}
+
+
+.ab-hero h1 {
+    animation: fadeInUp 2.4s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both;
+}
+
+.ab-hero p {
+    animation: fadeInUp 2.4s cubic-bezier(0.16, 1, 0.3, 1) 1.4s both;
+}
+
+.ab-hero button {
+    animation: fadeInUp 2.4s cubic-bezier(0.16, 1, 0.3, 1) 2s both;
+}
+
+
+.ct-hero h1 {
+    animation: fadeInUp 2.4s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both;
+}
+
+
+@supports (animation-timeline: view()) {
+
+    .welcome-text h1,
+    .paragraph,
+    .section5text,
+    .prices div,
+    .section7 h1,
+    .section8text,
+    .stories div {
+        animation: fadeInUp ease-out both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 50%;
+    }
+
+    .barber1,
+    .welcome-text2,
+    .barber-logo211 {
+        animation: slideInLeft ease-out both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 50%;
+    }
+
+    .barber2,
+    .section3pic img {
+        animation: slideInRight ease-out both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 50%;
+    }
+
+    .barbershoplogo,
+    .cards div {
+        animation: zoomIn ease-out both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 50%;
+    }
+
+    .working-hours,
+    #section4pic,
+    .buttondiv {
+        animation: fadeIn ease-out both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 50%;
+    }
+
+    /* ----- about page ----- */
+    .ab-welcome-row img,
+    .ab-story-item,
+    .ab-card,
+    .ab-panel {
+        animation: fadeInUp ease-out both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 50%;
+    }
+
+    .ab-welcome-info {
+        animation: slideInRight ease-out both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 50%;
+    }
+
+    .ct-logo-box,
+    .ct-info,
+    .ct-photos img,
+    .ct-form-box {
+        animation: fadeInUp ease-out both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 50%;
+    }
+}
